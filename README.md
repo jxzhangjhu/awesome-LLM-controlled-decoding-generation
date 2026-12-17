@@ -129,6 +129,12 @@ NeurIPS 2022. [[Paper]](https://arxiv.org/abs/2202.05262) [[Website]](https://ro
 ## Controlled Decoding
 
 
+- **Breaking the Space Barrier and its Application to Language Model Inference** \
+*Arip Asadulaev* \
+2026. [[Paper]](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf) [[Github]](https://github.com/Generated-Computers/Locals) 
+<!-- constrained decoding for JSON and tool calls  -->
+
+
 - **Aligning Large Language Models with Representation Editing: A Control Perspective**\
 *Lingkai Kong, Haorui Wang, Wenhao Mu, Yuanqi Du, Yuchen Zhuang, Yifei Zhou, Yue Song, Rongzhi Zhang, Kai Wang, Chao Zhang*\
 Arxiv 2024. [[Paper]](https://arxiv.org/pdf/2406.05954) 
