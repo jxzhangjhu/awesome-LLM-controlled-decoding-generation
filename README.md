@@ -246,6 +246,10 @@ ICLR 2024. [[Paper]](https://arxiv.org/abs/2310.06827)
 *Yuji Zhang, Sha Li, Jiateng Liu, Pengfei Yu, Yi R. Fung, Jing Li, Manling Li, Heng Ji* \
 arXiv 2024. [[Paper]](https://arxiv.org/abs/2407.08039) 
 
+- **Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping** \
+*Hanze Li, Jinhao You, Yichen Guo, Kai Tang, Shuangyang Xie, Xiande Huang* \
+ICASSP 2026. [[Paper]](https://arxiv.org/abs/2606.00819)
+
 
 
 <!-- ## Conditional Language Models -->
