@@ -121,6 +121,7 @@ NAACL 2024. [[Paper]](https://arxiv.org/pdf/2305.14739) [[Github]](https://githu
 EMNLP 2022. [[Paper]](https://arxiv.org/pdf/2210.13210) [[Github]](https://github.com/VanderpoelLiam/CPMI)
 
 - **Locating and Editing Factual Associations in GPT**\
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 *Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov*\
 NeurIPS 2022. [[Paper]](https://arxiv.org/abs/2202.05262) [[Website]](https://rome.baulab.info/)
 
