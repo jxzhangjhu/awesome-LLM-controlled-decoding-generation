@@ -50,6 +50,10 @@ arXiv 2024. [[Paper]](https://arxiv.org/abs/2406.16838)
 *Howard Chen, Huihan Li, Danqi Chen, Karthik Narasimhan* \
 arXiv 2022. [[Paper]](https://arxiv.org/abs/2212.10466) [[Github]](https://github.com/princeton-nlp/Cognac) 
 
+- **StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs** \
+*Jialin Yang, Dongfu Jiang, Lipeng He, Sherman Siu, Yuxuan Zhang, Disen Liao, Zhuofeng Li, Huaye Zeng, Yiming Jia, Haozhe Wang, Benjamin Schneider, Chi Ruan, Wentao Ma, Zhiheng Lyu, Yifei Wang, Yi Lu, Quy Duc Do, Ziyan Jiang, Ping Nie, Wenhu Chen* \
+TMLR, 2026. [[Paper]](https://openreview.net/forum?id=buDwV7LUA7) [[Github]](https://github.com/TIGER-AI-Lab/StructEval) [[Project]](https://tiger-ai-lab.github.io/StructEval/) [[Dataset]](https://huggingface.co/datasets/TIGER-Lab/StructEval)
+
 # Technical Report
 
 - **LLM Critics Help Catch LLM Bugs** \
@@ -127,6 +131,12 @@ NeurIPS 2022. [[Paper]](https://arxiv.org/abs/2202.05262) [[Website]](https://ro
 
 
 ## Controlled Decoding
+
+
+- **Breaking the Space Barrier and its Application to Language Model Inference** \
+*Arip Asadulaev* \
+2026. [[Paper]](https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf) [[Github]](https://github.com/Generated-Computers/Locals) 
+<!-- constrained decoding for JSON and tool calls  -->
 
 
 - **Aligning Large Language Models with Representation Editing: A Control Perspective**\
@@ -248,6 +258,18 @@ arXiv 2024. [[Paper]](https://arxiv.org/abs/2407.08039)
 
 
 
+- **ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation** \
+*Pengcheng Huang, Zhenghao Liu, Yukun Yan, Haiyan Zhao, Xiaoyuan Yi, Hao Chen, Zhiyuan Liu, Maosong Sun, Tong Xiao, Ge Yu, Chenyan Xiong* \
+NeurIPS 2025. [[Paper]](https://arxiv.org/abs/2502.15543) [[Github]](https://github.com/OpenBMB/ParamMute)
+
+- **SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation** \
+*Ruochang Li, Pengcheng Huang, Zhenghao Liu, Yukun Yan, Huiyuan Xie, Yu Gu, Ge Yu, Maosong Sun* \
+arXiv 2026. [[Paper]](https://arxiv.org/abs/2606.27786) [[Github]](https://github.com/OpenBMB/SPARK)
+
+- **Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping** \
+*Hanze Li, Jinhao You, Yichen Guo, Kai Tang, Shuangyang Xie, Xiande Huang* \
+ICASSP 2026. [[Paper]](https://arxiv.org/abs/2606.00819)
+
 <!-- ## Conditional Language Models -->
 
 ## Reinforcement Learning
@@ -277,6 +299,10 @@ IJCNLP-AACL 2023. [[Paper]](https://arxiv.org/abs/2309.10447) [[Github]](https:/
 - **Xiang Lisa Li, John Thickstun, Ishaan Gulrajani, Percy Liang, Tatsunori B. Hashimoto** \
 *Diffusion-LM Improves Controllable Text Generation* \
 NeurIPS 2022. [[Paper]](https://arxiv.org/abs/2205.14217) [[Github]](https://github.com/xiangli1999/diffusion-lm) 
+- **Empirical Analysis of Decoding Biases in Masked Diffusion Models** \
+*Pengcheng Huang, Tianming Liu, Zhenghao Liu, Yukun Yan, Shuo Wang, Tong Xiao, Zulong Chen, Maosong Sun* \
+ACL 2026. [[Paper]](https://aclanthology.org/2026.acl-long.311/) [[Github]](https://github.com/NEUIR/Uncode)
+
 
 
 
